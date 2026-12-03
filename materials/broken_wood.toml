@@ -1,0 +1,4 @@
+[[material]]
+name = "broken_wood"
+rbx_base = "Wood"
+material_variant_asset = "rbxassetid://0"
