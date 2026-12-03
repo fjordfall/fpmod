@@ -1,8 +1,8 @@
 [[model]]
-rbx_asset = "rbxassetid://0",
+rbx_asset = "rbxassetid://0"
 
 [[schema]]
-are_configs_editable_in_runtime = true,
+are_configs_editable_in_runtime = true
 display_name = "test block"
 block_kind = "testblock"
 is_viewable = true,
