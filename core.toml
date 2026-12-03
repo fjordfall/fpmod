@@ -1,0 +1,5 @@
+[[mod]]
+mod_name = "testblock"
+# for block names -- ensure you give them all good display names because they'll be addressed in this case as:
+# 'testblock:my_block_name"
+namespace = "testblock"
